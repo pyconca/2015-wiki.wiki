@@ -1,0 +1,24 @@
+### PyCon Canada 2015 Sprints - November 9th
+PyCon Canada Development Sprints is a day of intensive learning and development on an open source project of your choice, in a team environment. It's a time to come together with colleagues, old and new, to share what you've learned and apply it to an open source project.
+
+PyCon Canada provides the space and infrastructure (network, power, tables & chairs); you bring your skills, humanity, and brainpower (oh! and don't forget your computer).
+
+Enter your sprint here:
+
+- include links to your project
+- include project contact information
+- include new contributor tickets and on-boarding info
+- include sprint goals
+- encourage people to add their names to your sprint
+
+# Projects
+
+## Not Sure Yet (but I want to sprint)
+* Interested in sprinting, but not sure about a project? Add your name:
+
+## Your project here!
+* [Project Link](http://pycon.ca/)
+* Main Contact: [Sprinter Lead](mailto:sprinterlead@mailinator.com)
+* Interested in sprinting on This Project? Add your name:
+* [Sprinter One](mailto:sprinterone@mailinator.com)
+* Sprint tasks / issues list:  https://github.com/pyconca/2013-wiki/
