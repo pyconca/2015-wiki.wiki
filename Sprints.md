@@ -16,6 +16,7 @@ Enter your sprint here:
 ## Not Sure Yet (but I want to sprint)
 * Interested in sprinting, but not sure about a project? Add your name:
    - Peter McCormick
+   - [Ivan](https://github.com/ivan7707)
 
 ## Your project here!
 * [Project Link](http://pycon.ca/)
