@@ -16,7 +16,7 @@ TBD
 
 ### Add your name here:
 1. John Doe
-1.
+2. Jane Doe
 
 ## Interactive Media Development with Python & TouchDesigner
 ### Elburz Sorkhabi
@@ -39,7 +39,7 @@ TBD
 
 ### Add your name here:
 1. John Doe
-1.
+2. Jane Doe
 
 
 ## What the FORTRAN is ** Doing in Python
@@ -56,4 +56,4 @@ TBD
 
 ### Add your name here:
 1. John Doe
-1.
+2. Jane Doe
