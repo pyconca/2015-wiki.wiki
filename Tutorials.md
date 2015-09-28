@@ -5,10 +5,11 @@ The tutorials at PyCon Canada have a very limited capacity. If you're interested
 
 We will also be using this list to send out any tutorial requirements (things that you should have installed on your laptop before arriving at the tutorial).
 
-## Tutorial 1
-### Teacher
-### Date
-Description
+## Building HATEOAS driven RESTful APIs with ripozo
+### Tim Martin
+### Saturday at 10:40 a.m. to 11:50 a.m.
+If you have spent any time building RESTful API's you are sure to come across someone claiming you are doing it incorrectly because it does not incorporate HATEOAS. Even Roy Fielding asserts that an application must be driven by hypermedia to be RESTful! Many will claim that the tooling simply "isn't there yet". In this talk we'll disprove this assumption and walk you through creating hypermedia driven APIs with ripozo. We'll show you why this makes developing truly RESTful applications painless and even expose you to clients that make the beauty of self discovering APIs evident.
+
 ### Software requirements:
 
 TBD
@@ -17,6 +18,42 @@ TBD
 1. John Doe
 1.
 
-##Tutorial 2
+## Interactive Media Development with Python & TouchDesigner
+### Elburz Sorkhabi
+### Saturday at 1:40 p.m. to 3:10 p.m.
+n a world of smartphones, gestural sensors, and virtual reality, there is more than just a want for interactive and immersive media, there is an expectation for it. The reality is that as the world gravitates towards interactive and immersive media, Python is being chosen less and less by developers as their go-to tool because it lacks the facilities to quickly prototype and create architectures to support such process-intensive works. Compare Python with other languages and their respective creative coding frameworks and you'll begin to notice the startling gap in our toolset. With a wide gamut of choices ranging from C++ and openFrameworks or Cinder, Java environments like Processing, and even web technologies like Javascript, Flash and HTML, it's a shame that a comparable solution doesn't exist for Python. Regardless of the reason, there exists an alternative solution that has proven very successful: Derivative's TouchDesigner.
 
-##Tutorial 3
+Derivative's TouchDesigner has been a cornerstone in the immersive design and interactive technology industry for many years now, powering many of the leading live performances, events, and artistic installations around the world. With the release of TouchDesigner version 088, Python 3 has been deeply integrated into its architecture. This allows Python developers an easy way to create works beyond what's capable in Flash, Javascript, or Processing, such as driving multi-screen media walls, creating generative content with arrays of Microsoft Kinects and Leap Motions, interfacing with industry-standard audio and video equipment, processing of multi-layered 4k content for Oculus Rifts, projection mapping buildings and abstract surfaces, driving LED walls, lighting fixtures, and pyro for live concert tours, and more. This can all be developed inside of TouchDesigner's high-performance & real-time media framework using Python. For more examples of types of works covered in this tutorial visit http://nvoid.com.
+
+The sections of this tutorial are as follows:
+
+Part 1: Introductions, Definitions, Concepts, and Examples - General Introductions - Introduction to tools - Introduction to concepts of interactive media - Examples of interactive media installations - Breakdown of Python used in interactive media installations
+
+Part 2: Why Python and TouchDesigner? - Advantages of Python vs C++ - Advantages of Python in the real world - Features and capabilities of TouchDesigner
+
+Part 3: Demonstration and Live Coding - Prototyping, Analyzing, and Visualizing Sensor Data with Python - Get and Visualize Twitter data in real-time using Requests - Iterate and Render 3D geometry in real-time using Python
+
+### Software requirements:
+
+TBD
+
+### Add your name here:
+1. John Doe
+1.
+
+
+## What the FORTRAN is ** Doing in Python
+### en zyme
+### Sunday at 11:10 a.m. to 12:40 p.m.
+Exponentiation is just extended multiplication, or is it? Only up to a point. In reality, Real numbers don't really exist, there are only a finite number of Integers, negative zero is not always the same as positive zero, and Complex numbers really are. All of which make exponentiation both subtle and computationally expensive. A retrospective and prospective of the intricacies of reification of 'number' and the occasional futility of mathematical operations in particular, **.
+
+Use cases and examples of operations and functions related to exponentiation (e.g. power, square root, logarithm, hyperbolic cosine) will be drawn from Python and informed by FORTRAN, C. Implementations within Python will be compared and viewed through the lenses of CPython, NumPy, SciPy, Numba, PyPy, Decimal, Fractions, SymPy and more.
+
+A guided hands-on tour of the tools and challenges of working with bigger and bigger numbers and really tiny ones, too. We'll be looking under the covers to see what Python really does with numbers and operators by utilizing %timeit, dis, with just a taste of Concrete and Abstract Syntax, down to the underlying C code.
+### Software requirements:
+
+TBD
+
+### Add your name here:
+1. John Doe
+1.
