@@ -15,8 +15,9 @@ If you have spent any time building RESTful API's you are sure to come across so
 TBD
 
 ### Add your name here:
-1. John Doe
-2. Jane Doe
+1. 
+2. 
+3.
 
 ## Interactive Media Development with Python & TouchDesigner
 ### Elburz Sorkhabi
@@ -38,9 +39,9 @@ Part 3: Demonstration and Live Coding - Prototyping, Analyzing, and Visualizing 
 TBD
 
 ### Add your name here:
-1. John Doe
-2. Jane Doe
-
+1. 
+2.
+3.
 
 ## What the FORTRAN is ** Doing in Python
 ### en zyme
@@ -55,6 +56,6 @@ A guided hands-on tour of the tools and challenges of working with bigger and bi
 TBD
 
 ### Add your name here:
-1. John Doe
-2. Jane Doe
-3. Usman Ehtesham Gul
+1. Usman Ehtesham Gul
+2. 
+3. 
