@@ -41,8 +41,25 @@ Part 3: Demonstration and Live Coding - Prototyping, Analyzing, and Visualizing 
 
 ### Add your name here:
 1. 
-2.
-3.
+2. 
+3. 
+
+## Learn to analyse graphs with graph-tool for fun, fun, and profit!
+### Zach Aysan
+### Saturday at 3:50 p.m. to 5:05 p.m.
+Have you every had an Hard morning and thought to yourself:
+
+Self, why can't I understand the data I have here before me? Why can I not just create a Directed Acyclical Graph and create hierarchies of knowledge from a Wikipedia dump? Self how do I get better at analysing graphical data?
+
+Well you're in luck. We'll get you set up with graph-tool and someone to help guide you to the promised land of linear time.
+
+### Software requirements:
+TBD
+
+### Add your name here:
+1. 
+2. 
+3. 
 
 ## What the FORTRAN is ** Doing in Python
 ### en zyme
