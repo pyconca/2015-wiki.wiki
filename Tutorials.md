@@ -40,7 +40,7 @@ Part 3: Demonstration and Live Coding - Prototyping, Analyzing, and Visualizing 
 
 
 ### Add your name here:
-1. 
+1. Ashley Beattie
 2. 
 3. 
 
