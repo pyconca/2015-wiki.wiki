@@ -18,6 +18,7 @@ Enter your sprint here:
    - Peter McCormick
    - [Ivan](https://github.com/ivan7707)
    - [Cameron](https://github.com/cjmochrie)
+   - [Myles](https://github.com/myles)
 
 ## Your project here!
 * [Project Link](http://pycon.ca/)
