@@ -19,6 +19,7 @@ Enter your sprint here:
    - [Ivan](https://github.com/ivan7707)
    - [Cameron](https://github.com/cjmochrie)
    - [Myles](https://github.com/myles)
+   - [Rahul] (https://github.com/rudasi)
 
 ## Your project here!
 * [Project Link](http://pycon.ca/)
