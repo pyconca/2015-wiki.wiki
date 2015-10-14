@@ -58,8 +58,8 @@ TBD
 
 ### Add your name here:
 1. Josh Kerbel
-2.
-3. 
+2. Akshay Tiwary
+3. Sidhant Saraogi
 
 ## What the FORTRAN is ** Doing in Python
 ### en zyme
@@ -76,4 +76,5 @@ TBD
 ### Add your name here:
 1. Usman Ehtesham Gul
 2. Stefan W.
-3. 
+3. Akshay Tiwary
+4. Sidhant Saraogi
