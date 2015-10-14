@@ -41,7 +41,7 @@ Part 3: Demonstration and Live Coding - Prototyping, Analyzing, and Visualizing 
 
 ### Add your name here:
 1. Ashley Beattie
-2. 
+2. Stefan W.
 3. 
 
 ## Learn to analyse graphs with graph-tool for fun, fun, and profit!
@@ -75,5 +75,5 @@ TBD
 
 ### Add your name here:
 1. Usman Ehtesham Gul
-2. 
+2. Stefan W.
 3. 
