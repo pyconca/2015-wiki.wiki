@@ -57,8 +57,8 @@ Well you're in luck. We'll get you set up with graph-tool and someone to help gu
 TBD
 
 ### Add your name here:
-1. 
-2. 
+1. Josh Kerbel
+2.
 3. 
 
 ## What the FORTRAN is ** Doing in Python
