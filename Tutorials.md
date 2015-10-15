@@ -17,7 +17,8 @@ TBD
 ### Add your name here:
 1. Alex Volkov
 2. JM Lopez
-3.
+3. [Denis Carriere](http://GitHub.com/DenisCarriere)
+4.
 
 ## Interactive Media Development with Python & TouchDesigner
 ### Elburz Sorkhabi
