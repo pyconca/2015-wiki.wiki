@@ -16,7 +16,7 @@ TBD
 
 ### Add your name here:
 1. Alex Volkov
-2. 
+2. JM Lopez
 3.
 
 ## Interactive Media Development with Python & TouchDesigner
