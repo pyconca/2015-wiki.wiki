@@ -28,3 +28,10 @@ Enter your sprint here:
 * Interested in sprinting on This Project? Add your name:
 * [Sprinter One](mailto:sprinterone@mailinator.com)
 * Sprint tasks / issues list:  https://github.com/pyconca/2015-wiki/
+
+## django-watchman
+* [django-watchman](https://github.com/mwarkentin/django-watchman)
+* Main Contact: [Michael Warkentin](mailto:mwarkentin@gmail.com)
+* Interested in sprinting on This Project? Add your name:
+* [Sprinter One](mailto:sprinterone@mailinator.com)
+* Sprint tasks / issues list: https://github.com/mwarkentin/django-watchman/labels/pycon
