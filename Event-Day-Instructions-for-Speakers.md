@@ -1,6 +1,6 @@
 # Registration
 
-- General registration will be between 8:30 and 9:30 am on Saturday November 7.
+- General registration will be between 8:30 a.m. and 9:30 a.m. on Saturday November 7.
 - During peak registration period, speakers and tutorial leaders should go to the t-shirt table to register.
 - At registration, you will receive your badge and lanyard, t-shirt (if you ordered one).
 - Registration will continue to be operate throughout the event.
