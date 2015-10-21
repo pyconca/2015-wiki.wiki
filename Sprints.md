@@ -13,6 +13,13 @@ Enter your sprint here:
 
 # Projects
 
+## django-watchman
+* [django-watchman](https://github.com/mwarkentin/django-watchman)
+* Main Contact: [Michael Warkentin](mailto:mwarkentin@gmail.com)
+* Interested in sprinting on This Project? Add your name:
+* [Sprinter One](mailto:sprinterone@mailinator.com)
+* Sprint tasks / issues list: https://github.com/mwarkentin/django-watchman/labels/pycon
+
 ## Not Sure Yet (but I want to sprint)
 * Interested in sprinting, but not sure about a project? Add your name:
    - Peter McCormick
@@ -29,9 +36,3 @@ Enter your sprint here:
 * [Sprinter One](mailto:sprinterone@mailinator.com)
 * Sprint tasks / issues list:  https://github.com/pyconca/2015-wiki/
 
-## django-watchman
-* [django-watchman](https://github.com/mwarkentin/django-watchman)
-* Main Contact: [Michael Warkentin](mailto:mwarkentin@gmail.com)
-* Interested in sprinting on This Project? Add your name:
-* [Sprinter One](mailto:sprinterone@mailinator.com)
-* Sprint tasks / issues list: https://github.com/mwarkentin/django-watchman/labels/pycon
