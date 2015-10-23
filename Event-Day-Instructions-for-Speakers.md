@@ -17,3 +17,12 @@
 - Session chair will help you get set up. The chair will also signal you when you have 10 minutes left, then 5 minutes, and finally 1 minute. Please discuss special instructions with the session chair.
 - ~~You will need to account for your own Q&A time. For example, if you wish to have Q&A, wrap up your talk at the 10 minute mark.~~ Let the session chair know if you need time for Q&A. Countdown will be adjusted accordingly.
 - For tutorial leaders, volunteers will be available for assistance, and will warn you as then end of your session nears.
+
+# Tech Specs
+
+- Speakers must bring their own laptops in order to display slides
+- Your laptop must support one of the following display connectors:
+   * VGA
+   * HDMI
+   * Mini DisplayPort (we will provide the necessary adapters for each talk room)
+- The venue projectors are 4:3 aspect ratio at a resolution of 1024x768
