@@ -28,6 +28,7 @@ Enter your sprint here:
    - [Myles](https://github.com/myles)
    - [Rahul] (https://github.com/rudasi)
    - [Andre](https://github.com/aerler)
+   - [Francis Deslauriers](https://github.com/frdeso)
 
 ## Your project here!
 * [Project Link](http://pycon.ca/)
