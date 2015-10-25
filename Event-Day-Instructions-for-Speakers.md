@@ -1,3 +1,5 @@
+_Work in progress. These instructions are not final._
+
 # Registration
 
 - General registration will be in the main foyer off St. George Street between 8:30 a.m. and 9:30 a.m. on Saturday November 7.
