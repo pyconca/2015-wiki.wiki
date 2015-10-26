@@ -20,6 +20,19 @@ Enter your sprint here:
 * [Sprinter One](mailto:sprinterone@mailinator.com)
 * Sprint tasks / issues list: https://github.com/mwarkentin/django-watchman/labels/pycon
 
+## django-sharding
+* [django-watchman](https://github.com/jbkahn/django-sharding)
+* Main Contact: [Joseph Kahn](mailto:josephbkahn@gmail.com)
+* Interested in sprinting on This Project? Add your name:
+* [Sprinter One](mailto:sprinterone@mailinator.com)
+* Issues list: https://github.com/jbkahn/django-sharding/issues
+* Sprint tasks:
+  - Improve exception handling and messaging.
+  - Replication Lag work.
+  - A system for copying data across shards and marking data as read only.
+  - Some better defaults and more commonly needed ones.
+  - Better test coverage.
+
 ## Not Sure Yet (but I want to sprint)
 * Interested in sprinting, but not sure about a project? Add your name:
    - Peter McCormick
