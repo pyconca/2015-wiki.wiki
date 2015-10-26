@@ -21,7 +21,7 @@ Enter your sprint here:
 * Sprint tasks / issues list: https://github.com/mwarkentin/django-watchman/labels/pycon
 
 ## django-sharding
-* [django-watchman](https://github.com/jbkahn/django-sharding)
+* [django-sharding](https://github.com/jbkahn/django-sharding)
 * Main Contact: [Joseph Kahn](mailto:josephbkahn@gmail.com)
 * Interested in sprinting on This Project? Add your name:
 * [Sprinter One](mailto:sprinterone@mailinator.com)
