@@ -31,13 +31,20 @@ The sections of this tutorial are as follows:
 
 Part 1: Introductions, Definitions, Concepts, and Examples - General Introductions - Introduction to tools - Introduction to concepts of interactive media - Examples of interactive media installations - Breakdown of Python used in interactive media installations
 
-Part 2: Why Python and TouchDesigner? - Advantages of Python vs C++ - Advantages of Python in the real world - Features and capabilities of TouchDesigner
+Part 2: Demonstration and Live Coding - Prototyping, Analyzing, and Visualizing Sensor Data with Python - Get and Visualize Twitter data in real-time using Requests - Iterate and Render 3D geometry in real-time using Python
 
-Part 3: Demonstration and Live Coding - Prototyping, Analyzing, and Visualizing Sensor Data with Python - Get and Visualize Twitter data in real-time using Requests - Iterate and Render 3D geometry in real-time using Python
+The goal of this tutorial is to quickly use TouchDesigner and Python to:
 
-### Software requirements:
+1. Get sensor inputs and create control values and triggers
+2. Use the sensor triggers to scrape data from Twitter using Python Requests library
+3. Analyze the incoming tweets to create a map of most used words in tweets relating to PyCon Canada 2015
+4. Visualize the word cloud
+5. Use sensor control values to manipulate the word cloud in real-time
 
-1. Derivative TouchDesigner 088
+### Requirements:
+
+1. Download all the required tools and follow the pre-requisite steps on the [Tutorial's GitHub Repo](https://github.com/elburz/PyConCa2015-TouchDesigner)
+2. If you'd like to actively program along, bring an ethernet cable to connect to our local switch to receive sensor data over the network.
 
 
 ### Add your name here:
