@@ -63,6 +63,7 @@ TBD
 3. Sidhant Saraogi
 4. David Wolever
 5. Matt Stata
+6. Torsten Scholak
 
 ## What the FORTRAN is ** Doing in Python
 ### en zyme
