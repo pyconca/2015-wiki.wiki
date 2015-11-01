@@ -2,7 +2,7 @@
 - Saturday, 8:30 am to 12:20 pm; and Sunday, 9:00 am to 11:00 am just inside the St. George Street entrance.
 - During peak registration period, which is Saturday 8:30 am to 9:30 am, speakers and tutorial leaders should go to the t-shirt table to register.
 - You will receive your badge, lanyard, t-shirt (if you ordered one).
-- After the scheduled registration periods, we will be moving you can register upstairs in the green room.
+- After the scheduled registration periods, we will move registration upstairs to the green room.
 
 # Green room
 - The green room is on the 5th floor, in BA 5205.
@@ -26,7 +26,7 @@
 - For tutorial leaders, volunteers will be available for assistance during set-up and throughout your tutorial. Please be sure you let us know what you need ahead of your tutorial. We will have a supply of extension cords, power bars, and whiteboard markers in the green room.
 
 # Tech Specs
-- Speakers must bring their own laptops in order to display slides
+- Speakers must bring their own laptops in order to display slides.
 - Your laptop must support one of the following display connectors:
    * VGA
    * HDMI
