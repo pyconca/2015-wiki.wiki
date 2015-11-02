@@ -9,7 +9,6 @@
 - Please check-in here 30 minutes before your talk or tutorial to receive any last minute instructions. We will also make a copy of your slides.
 - The room will be attended at all times, so it is a secure space for you to leave your personal items.
 - We will have aspirin, water bottles, snacks and coffee, so feel free to stay and relax.
-- A volunteer will escort you to your talk or tutorial room.
 
 # Videos
 - We would like all talks to be recorded and posted on our YouTube channel.
