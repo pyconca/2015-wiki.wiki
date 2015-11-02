@@ -42,6 +42,7 @@ Enter your sprint here:
    - [Rahul] (https://github.com/rudasi)
    - [Andre](https://github.com/aerler)
    - [Francis Deslauriers](https://github.com/frdeso)
+   - [Doug Latornell](https://github.com/douglatornell)
 
 ## Your project here!
 * [Project Link](http://pycon.ca/)
