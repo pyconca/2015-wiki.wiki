@@ -12,7 +12,7 @@ If you have spent any time building RESTful API's you are sure to come across so
 
 ### Software requirements:
 
-1. Python installed (>2.6)
+1. Python (>=2.6)
 2. [pip](http://pip.readthedocs.org/en/stable/installing/)
 3. [virtualenv](https://virtualenv.readthedocs.org/en/latest/installation.html)(recommended)
 
