@@ -35,7 +35,7 @@ Enter your sprint here:
 
 ## Not Sure Yet (but I want to sprint)
 * Interested in sprinting, but not sure about a project? Add your name:
-   - Peter McCormick
+   - [Peter McCormick](https://github.com/pdmccormick)
    - [Ivan](https://github.com/ivan7707)
    - [Cameron](https://github.com/cjmochrie)
    - [Myles](https://github.com/myles)
