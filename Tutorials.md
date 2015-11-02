@@ -52,7 +52,7 @@ The goal of this tutorial is to quickly use TouchDesigner and Python to:
 ### Add your name here:
 1. Ashley Beattie
 2. Stefan W.
-3. 
+3. Josh Kerbel
 
 ## Learn to analyse graphs with graph-tool for fun, fun, and profit!
 ### Zach Aysan
