@@ -44,6 +44,7 @@ Enter your sprint here:
    - [Francis Deslauriers](https://github.com/frdeso)
    - [Doug Latornell](https://github.com/douglatornell)
    - [Shunzhe Yu](https://github.com/chocoluffy)
+   - [Mike Fletcher] (http://www.vrplumber.com)
 
 ## Your project here!
 * [Project Link](http://pycon.ca/)
