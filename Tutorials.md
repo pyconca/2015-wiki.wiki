@@ -55,6 +55,7 @@ The goal of this tutorial is to quickly use TouchDesigner and Python to:
 3. Josh Kerbel
 4. Abtin Afshar
 5. Shunzhe Yu
+6. Galina (Ryan) Galimova
 
 ## Learn to analyse graphs with graph-tool for fun, fun, and profit!
 ### Zach Aysan
@@ -78,6 +79,7 @@ TBD
 7. Catherine Tam
 8. Rastko Anicic
 9. Andre Erler
+10. Galina (Ryan) Galimova
 
 ## What the FORTRAN is ** Doing in Python
 ### en zyme
