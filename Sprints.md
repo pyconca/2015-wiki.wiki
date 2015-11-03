@@ -40,7 +40,7 @@ Enter your sprint here:
    - [Cameron](https://github.com/cjmochrie)
    - [Myles](https://github.com/myles)
    - [Rahul] (https://github.com/rudasi)
-   - [Andre](https://github.com/aerler)
+   - [Andre Erler](https://github.com/aerler)
    - [Francis Deslauriers](https://github.com/frdeso)
    - [Doug Latornell](https://github.com/douglatornell)
    - [Shunzhe Yu](https://github.com/chocoluffy)
