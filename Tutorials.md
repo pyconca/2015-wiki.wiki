@@ -18,7 +18,7 @@ If you have spent any time building RESTful API's you are sure to come across so
 
 ### Add your name here:
 1. Alex Volkov
-2. JM Lopez
+2. [JM Lopez](http://github.com/jm66)
 3. [Denis Carriere](http://GitHub.com/DenisCarriere) 
 4. Hyungtae Kim
 5. [Zeeshan Qureshi](http://zqureshi.in)
@@ -58,6 +58,7 @@ The goal of this tutorial is to quickly use TouchDesigner and Python to:
 5. Shunzhe Yu
 6. Galina (Ryan) Galimova
 7. [Zeeshan Qureshi](http://zqureshi.in)
+8. [JM Lopez](http://github.com/jm66)
 
 ## Learn to analyse graphs with graph-tool for fun, fun, and profit!
 ### Zach Aysan
@@ -83,7 +84,8 @@ TBD
 9. Andre Erler
 10. Galina (Ryan) Galimova
 11. Julie Sturgeon
-12. Calin Cuciureanu
+12. Colin Cuciureanu
+13. [JM Lopez](http://github.com/jm66)
 
 ## What the FORTRAN is ** Doing in Python
 ### en zyme
