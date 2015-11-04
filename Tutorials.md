@@ -82,6 +82,7 @@ TBD
 8. Rastko Anicic
 9. Andre Erler
 10. Galina (Ryan) Galimova
+11. Julie Sturgeon
 
 ## What the FORTRAN is ** Doing in Python
 ### en zyme
