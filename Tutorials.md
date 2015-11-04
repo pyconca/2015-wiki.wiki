@@ -22,6 +22,7 @@ If you have spent any time building RESTful API's you are sure to come across so
 3. [Denis Carriere](http://GitHub.com/DenisCarriere) 
 4. Hyungtae Kim
 5. [Zeeshan Qureshi](http://zqureshi.in)
+6. Mohit Gupta
 
 ## Interactive Media Development with Python & TouchDesigner
 ### Elburz Sorkhabi
@@ -59,8 +60,7 @@ The goal of this tutorial is to quickly use TouchDesigner and Python to:
 6. Galina (Ryan) Galimova
 7. [Zeeshan Qureshi](http://zqureshi.in)
 8. [JM Lopez](http://github.com/jm66)
-9. Mohit Gupta
-10. George Peristerakis
+9. George Peristerakis
 
 ## Learn to analyse graphs with graph-tool for fun, fun, and profit!
 ### Zach Aysan
