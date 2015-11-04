@@ -45,6 +45,7 @@ Enter your sprint here:
    - [Doug Latornell](https://github.com/douglatornell)
    - [Shunzhe Yu](https://github.com/chocoluffy)
    - [Mike Fletcher] (http://www.vrplumber.com)
+   - [Dorian Pula](https://github.com/dorianpula/)
 
 ## Your project here!
 * [Project Link](http://pycon.ca/)
