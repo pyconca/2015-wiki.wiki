@@ -93,6 +93,7 @@ TBD
 13. [JM Lopez](http://github.com/jm66)
 14. George Peristerakis
 15. Masoud Hashemi
+16. Kanika
 
 ## What the FORTRAN is ** Doing in Python
 ### en zyme
