@@ -33,6 +33,15 @@ Enter your sprint here:
   - Some better defaults and more commonly needed ones.
   - Better test coverage.
 
+## ripozo
+* [ripozo](https://github.com/vertical-knowledge/ripozo)
+* Main Contact: [Tim Martin](mailto:tim.martin@vertical-knowledge.com)
+* Interested in sprinting on This Project? Add your name:
+   - 
+* Sprint tasks / issues list:
+   - [ripozo issues] (https://github.com/vertical-knowledge/ripozo/issues)
+   - [ripozo-sqlalchemy issues] (https://github.com/vertical-knowledge/ripozo-sqlalchemy/issues)
+
 ## Not Sure Yet (but I want to sprint)
 * Interested in sprinting, but not sure about a project? Add your name:
    - [Peter McCormick](https://github.com/pdmccormick)
