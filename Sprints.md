@@ -42,6 +42,16 @@ Enter your sprint here:
    - [ripozo issues] (https://github.com/vertical-knowledge/ripozo/issues)
    - [ripozo-sqlalchemy issues] (https://github.com/vertical-knowledge/ripozo-sqlalchemy/issues)
 
+## lazyarray
+lazyarray is built on numpy arrays and implements a simple lazy execution/evaluation mechanism. This is helpful for many data analysis applications in science and engineering. Currently lazyarray only supports 2D arrays. The main goal of this sprint would be to extend support to multi-dimensional arrays (N-D).
+* [lazyarray on BitBucket](https://bitbucket.org/apdavison/lazyarray/)
+* Main Contact: [Andre Erler](https://github.com/aerler)
+
+* Interested in sprinting on This Project? Add your name:
+* Sprint tasks / issues list:
+   - support for multi-dimensional arrays (currently only 2D)
+   - support for arrays from NetCDF4 (or HDF5) files
+
 ## Not Sure Yet (but I want to sprint)
 * Interested in sprinting, but not sure about a project? Add your name:
    - [Peter McCormick](https://github.com/pdmccormick)
@@ -49,7 +59,6 @@ Enter your sprint here:
    - [Cameron](https://github.com/cjmochrie)
    - [Myles](https://github.com/myles)
    - [Rahul] (https://github.com/rudasi)
-   - [Andre Erler](https://github.com/aerler)
    - [Francis Deslauriers](https://github.com/frdeso)
    - [Doug Latornell](https://github.com/douglatornell)
    - [Shunzhe Yu](https://github.com/chocoluffy)
