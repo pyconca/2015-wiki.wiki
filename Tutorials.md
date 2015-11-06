@@ -26,6 +26,7 @@ If you have spent any time building RESTful API's you are sure to come across so
 6. Mohit Gupta
 7. [Myles Braithwaite](http://myles.coffee)
 8. Gregory Szilagyi
+9. Steven Butterworth
 
 ## Interactive Media Development with Python & TouchDesigner
 ### Elburz Sorkhabi
