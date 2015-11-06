@@ -115,3 +115,4 @@ TBD
 4. Sidhant Saraogi
 5. Cameron Mochrie
 6. [Zeeshan Qureshi](http://zqureshi.in)
+7. Doug Latornell
