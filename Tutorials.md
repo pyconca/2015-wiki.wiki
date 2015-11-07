@@ -69,6 +69,7 @@ The goal of this tutorial is to quickly use TouchDesigner and Python to:
 10. [Alexander Hosking](https://github.com/ahosking)
 11. Hamid Ebrahimi
 12. Tim van Boxtel
+13. Yanqi Li
 
 ## Learn to analyse graphs with graph-tool for fun, fun, and profit!
 ### Zach Aysan
@@ -132,3 +133,4 @@ TBD
 6. [Zeeshan Qureshi](http://zqureshi.in)
 7. Doug Latornell
 8. Catherine Tam
+9. Yanqi Li
