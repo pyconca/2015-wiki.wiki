@@ -28,6 +28,7 @@ If you have spent any time building RESTful API's you are sure to come across so
 8. Gregory Szilagyi
 9. Steven Butterworth
 
+
 ## Interactive Media Development with Python & TouchDesigner
 ### Elburz Sorkhabi
 ### Saturday at 1:40 p.m. to 3:10 p.m.
@@ -107,6 +108,7 @@ TBD
 23. Eric Shiu
 24. Dean Wang
 25. Engin Arslan
+26. Ivan Jankovic
 
 ## What the FORTRAN is ** Doing in Python
 ### en zyme
