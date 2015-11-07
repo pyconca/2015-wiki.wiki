@@ -102,6 +102,7 @@ TBD
 19. [Kartik Hariharan](https://github.com/kartikg3)
 20. Vida Sadri
 21. Navid Shakibapour
+22. Cesar Osorio
 
 ## What the FORTRAN is ** Doing in Python
 ### en zyme
