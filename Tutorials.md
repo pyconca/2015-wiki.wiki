@@ -112,6 +112,7 @@ TBD
 27. Ahmadul Hassan
 28. Yanqi Li
 29. Asad Ali
+30. Sophy O
 
 ## What the FORTRAN is ** Doing in Python
 ### en zyme
