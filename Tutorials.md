@@ -100,6 +100,8 @@ TBD
 17. Sye van der Veen
 18. Hamid Ebrahimi
 19. [Kartik Hariharan](https://github.com/kartikg3)
+20. Vida Sadri
+21. Navid Shakibapour
 
 ## What the FORTRAN is ** Doing in Python
 ### en zyme
