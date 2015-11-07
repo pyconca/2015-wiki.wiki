@@ -127,3 +127,4 @@ TBD
 5. Cameron Mochrie
 6. [Zeeshan Qureshi](http://zqureshi.in)
 7. Doug Latornell
+8. Catherine Tam
