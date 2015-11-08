@@ -65,6 +65,14 @@ lazyarray is built on numpy arrays and implements a simple lazy execution/evalua
   - Add JSON encoding to jsonb field
   - Tests, tests, tests.
 
+## skyfield
+* [The Skyfield astronomy library](http://rhodesmill.org/skyfield/)
+* Main contact: [Brandon Rhodes](mailto:brandon@rhodesmill.org)
+* For beginners or experienced programmers
+* Possible projects are on the [project TODO list.](https://github.com/skyfielders/python-skyfield/blob/master/TODO.rst)
+* Interested in sprinting on This Project? Add your name:
+  - ?
+
 ## Not Sure Yet (but I want to sprint)
 * Interested in sprinting, but not sure about a project? Add your name:
    - [Peter McCormick](https://github.com/pdmccormick)
