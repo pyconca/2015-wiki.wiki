@@ -54,6 +54,17 @@ lazyarray is built on numpy arrays and implements a simple lazy execution/evalua
    - support for multi-dimensional arrays (currently only 2D)
    - support for arrays from NetCDF4 (or HDF5) files
 
+## django-jsonb encoding
+* [django-django Postgresql jsonb fields](https://github.com/django/django/blob/master/django/contrib/postgres/fields/jsonb.py)
+* Main Contact: [Jim Graham](mailto:james.a.graham@gmail.com)
+* I'm looking to get encoding using `DjangoJSONEncoder` into the `JSONField`
+* This shouldn't take too long.
+* Interested in sprinting on This Project? Add your name:
+* [Sprinter One](mailto:sprinterone@mailinator.com)
+* Sprint tasks:
+  - Add JSON encoding to jsonb field
+  - Tests, tests, tests.
+
 ## Not Sure Yet (but I want to sprint)
 * Interested in sprinting, but not sure about a project? Add your name:
    - [Peter McCormick](https://github.com/pdmccormick)
