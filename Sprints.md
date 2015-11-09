@@ -89,6 +89,7 @@ lazyarray is built on numpy arrays and implements a simple lazy execution/evalua
    - [Jeff Wadden](http://github.com/jwadden)
    - [Pek](http://github.com/syutbai)
    - [Alex Tucker](http://github.com/alextucker)
+   - [Martin Hill](http://github.com/martinhill)
 
 ## Your project here!
 * [Project Link](http://pycon.ca/)
